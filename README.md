@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Movie Recommendation System using Apache Spark with MongoDB Integration
 
 This project demonstrates a movie recommendation system built using Apache Spark's MLlib library with MongoDB integration. It uses the Alternating Least Squares (ALS) algorithm to provide collaborative filtering based recommendations and stores data persistently in MongoDB.
@@ -94,3 +95,7 @@ The system automatically:
 - Stores user recommendations in the `userRecommendations` collection
 - Stores movie recommendations in the `movieRecommendations` collection
 - Falls back to sample data generation if MongoDB is unavailable
+=======
+# spark-movie-recomandation-system
+website
+>>>>>>> 0fa86799a83f4ec969f6b624be837c081cb59f81
