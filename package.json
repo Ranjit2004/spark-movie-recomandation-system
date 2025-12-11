@@ -1,0 +1,22 @@
+{
+  "name": "moviematch-website",
+  "version": "1.0.0",
+  "description": "A beautiful user interface for the Movie Recommendation System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "movie",
+    "recommendation",
+    "website",
+    "ui"
+  ],
+  "author": "MovieMatch Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}

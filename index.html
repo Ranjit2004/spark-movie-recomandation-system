@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personalized movie recommendations powered by Apache Spark">
+    <meta name="theme-color" content="#ff6b6b">
+    <link rel="manifest" href="/manifest.json">
+    <title>MovieMatch - Personalized Movie Recommendations</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Using system fonts for offline support -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        /* Fallback to system fonts if Google Fonts fails */
+        body { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; }
+    </style>
+    <!-- Font Awesome - will use local fallback if CDN fails -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" onerror="this.onerror=null; this.href='css/fontawesome.css';">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <h1>Movie<span>Match</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#recommendations">Recommendations</a></li>
+                    <li><a href="#genres">Genres</a></li>
+                    <li><a href="#regional">Regional</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Discover Your Next Favorite Movie</h1>
+                <p>Get personalized movie recommendations powered by Apache Spark and machine learning algorithms</p>
+                <button class="cta-button" onclick="scrollToSection('recommendations')">Get Started</button>
+            </div>
+        </section>
+
+        <!-- Movie Rating Section -->
+        <section class="rating-section">
+            <h2>Rate Some Movies</h2>
+            <p>Help us understand your preferences by rating these popular films</p>
+            <div class="movies-grid" id="moviesGrid">
+                <!-- Movies will be populated by JavaScript -->
+            </div>
+            <div class="rating-buttons">
+                <button class="submit-ratings" onclick="submitRatings()">Submit Ratings</button>
+                <button class="clear-ratings" onclick="clearRatings()">Clear All Ratings</button>
+            </div>
+        </section>
+
+        <!-- Genre Showcase Section -->
+        <section class="genre-showcase" id="genres">
+            <h2>Explore by Genre</h2>
+            <div class="genre-tabs">
+                <button class="genre-tab active" onclick="filterByGenre('all', this)">All</button>
+                <button class="genre-tab" onclick="filterByGenre('horror', this)">Horror</button>
+                <button class="genre-tab" onclick="filterByGenre('thriller', this)">Thriller</button>
+                <button class="genre-tab" onclick="filterByGenre('action', this)">Action</button>
+                <button class="genre-tab" onclick="filterByGenre('comedy', this)">Comedy</button>
+                <button class="genre-tab" onclick="filterByGenre('drama', this)">Drama</button>
+            </div>
+            <div class="movies-grid" id="genreMoviesGrid">
+                <!-- Genre-filtered movies will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Regional Movies Section -->
+        <section class="regional-showcase" id="regional">
+            <h2>Regional Movies</h2>
+            <div class="genre-description">
+                <p>Discover amazing regional cinema from different parts of India</p>
+            </div>
+            <div class="regional-tabs">
+                <button class="regional-tab active" onclick="filterByRegion('all', this)">All</button>
+                <button class="regional-tab" onclick="filterByRegion('kannada', this)">Kannada</button>
+                <button class="regional-tab" onclick="filterByRegion('hindi', this)">Hindi</button>
+                <button class="regional-tab" onclick="filterByRegion('telugu', this)">Telugu</button>
+                <button class="regional-tab" onclick="filterByRegion('tamil', this)">Tamil</button>
+            </div>
+            <div class="featured-movies-grid">
+                <!-- Regional movies will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Recommendations Section -->
+        <section class="recommendations" id="recommendations">
+            <h2>Your Personalized Recommendations</h2>
+            <p>Based on your ratings and preferences, we've curated these suggestions just for you</p>
+            <div class="recommendations-container">
+                <div class="user-profile">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>User Profile</h3>
+                    <div class="user-stats">
+                        <p>Movies Rated: <span id="ratedCount">0</span></p>
+                        <p>Favorite Genres: <span id="favoriteGenres">-</span></p>
+                    </div>
+                </div>
+                <div class="recommended-movies">
+                    <div class="recommendations-grid" id="recommendationsGrid">
+                        <!-- Recommendations will be populated by JavaScript -->
+                        <div class="placeholder-message">
+                            <i class="fas fa-star"></i>
+                            <p>Rate some movies to get personalized recommendations!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Horror & Thriller Section -->
+        <section class="featured-genres">
+            <h2>Featured Horror & Thriller Movies</h2>
+            <div class="genre-description">
+                <p>Experience the thrill and suspense with our handpicked selection of horror and thriller films</p>
+            </div>
+            <div class="featured-movies-grid" id="horrorMoviesGrid">
+                <!-- Horror & Thriller movies will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <h2>About MovieMatch</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>MovieMatch is an advanced movie recommendation system built with Apache Spark and machine learning algorithms. Our system analyzes your movie preferences to provide personalized recommendations tailored just for you.</p>
+                    <p>Using collaborative filtering techniques, we compare your ratings with other users to find patterns and suggest films you're likely to enjoy.</p>
+                    <div class="tech-stack">
+                        <h3>Technology Stack</h3>
+                        <ul>
+                            <li><i class="fab fa-java"></i> Apache Spark</li>
+                            <li><i class="fas fa-brain"></i> Machine Learning</li>
+                            <li><i class="fas fa-database"></i> MongoDB</li>
+                            <li><i class="fab fa-js"></i> JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-film"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-film"></i>
+                    <h3>Movie<span>Match</span></h3>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#recommendations">Recommendations</a>
+                    <a href="#genres">Genres</a>
+                    <a href="#regional">Regional</a>
+                    <a href="#about">About</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 MovieMatch. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Register Service Worker for offline support
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then((registration) => {
+                        console.log('ServiceWorker registration successful');
+                    })
+                    .catch((err) => {
+                        console.log('ServiceWorker registration failed');
+                    });
+            });
+        }
+    </script>
+</body>
+</html>

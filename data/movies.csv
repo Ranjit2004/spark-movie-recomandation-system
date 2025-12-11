@@ -1,0 +1,51 @@
+movieId,title,genres,poster
+1,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy,https://m.media-amazon.com/images/I/71G8lzlN5lL._AC_SY679_.jpg
+2,Jumanji (1995),Adventure|Children|Fantasy,https://m.media-amazon.com/images/I/81A42kn23QL._AC_SY679_.jpg
+3,Grumpier Old Men (1995),Comedy|Romance,https://m.media-amazon.com/images/I/81fDbsg9ENL._AC_SY679_.jpg
+4,Waiting to Exhale (1995),Comedy|Drama|Romance,https://m.media-amazon.com/images/I/81JCuQh0DIL._AC_SY679_.jpg
+5,Father of the Bride Part II (1995),Comedy,https://m.media-amazon.com/images/I/81vTHovrz+L._AC_SY679_.jpg
+6,Heat (1995),Action|Crime|Thriller,https://m.media-amazon.com/images/I/81FC1b5SYGL._AC_SY679_.jpg
+7,Sabrina (1995),Comedy|Romance,https://m.media-amazon.com/images/I/81B0P0AE0LL._AC_SY679_.jpg
+8,Tom and Huck (1995),Adventure|Children,https://m.media-amazon.com/images/I/81fz8Lvk-EL._AC_SY679_.jpg
+9,Avatar (2009),Action|Adventure|Fantasy|Sci-Fi,https://m.media-amazon.com/images/I/815UlVhufNL._AC_SY679_.jpg
+10,The Avengers (2012),Action|Adventure|Sci-Fi,https://m.media-amazon.com/images/I/81v7kxCVXML._AC_SY679_.jpg
+11,Black Panther (2018),Action|Adventure|Sci-Fi,https://m.media-amazon.com/images/I/81RWhHkwEiL._AC_SY679_.jpg
+12,Avengers: Endgame (2019),Action|Adventure|Sci-Fi,https://m.media-amazon.com/images/I/81UWBqvKtiL._AC_SY679_.jpg
+13,Spider-Man: Into the Spider-Verse (2018),Action|Adventure|Animation|Comedy|Sci-Fi,https://m.media-amazon.com/images/I/81ihX7XrdBL._AC_SY679_.jpg
+14,Parasite (2019),Comedy|Drama|Thriller,https://m.media-amazon.com/images/I/71YuSh642JL._AC_SY679_.jpg
+15,Joker (2019),Crime|Drama|Thriller,https://m.media-amazon.com/images/I/815FoSdec9L._AC_SY679_.jpg
+16,The Lion King (2019),Adventure|Animation|Drama|Musical,https://m.media-amazon.com/images/I/81gyyZ8dYFL._AC_SY679_.jpg
+17,Frozen II (2019),Adventure|Animation|Comedy|Fantasy|Musical,https://m.media-amazon.com/images/I/81DgL5bV4DL._AC_SY679_.jpg
+18,Star Wars: The Force Awakens (2015),Action|Adventure|Fantasy|Sci-Fi,https://m.media-amazon.com/images/I/81RIpJpAX7L._AC_SY679_.jpg
+19,Top Gun: Maverick (2022),Action|Drama,https://m.media-amazon.com/images/I/81gi2QRsEiL._AC_SY679_.jpg
+20,Everything Everywhere All at Once (2022),Action|Adventure|Comedy|Fantasy|Sci-Fi,https://m.media-amazon.com/images/I/81OjbdPxwAL._AC_SY679_.jpg
+21,Get Out (2017),Horror|Mystery|Thriller,https://m.media-amazon.com/images/I/81T4Gf9bJ+L._AC_SY679_.jpg
+22,Hereditary (2018),Horror|Mystery|Thriller,https://m.media-amazon.com/images/I/81DhsStnEML._AC_SY679_.jpg
+23,A Quiet Place (2018),Drama|Horror|Sci-Fi|Thriller,https://m.media-amazon.com/images/I/81xUYY6jlVL._AC_SY679_.jpg
+24,Us (2019),Horror|Mystery|Thriller,https://m.media-amazon.com/images/I/8195t5iDWYL._AC_SY679_.jpg
+25,Midsommar (2019),Drama|Horror|Mystery|Thriller,https://m.media-amazon.com/images/I/81O2NBqLCxL._AC_SY679_.jpg
+26,The Conjuring (2013),Horror|Thriller,https://m.media-amazon.com/images/I/81ewNYJv4FL._AC_SY679_.jpg
+27,It (2017),Horror|Thriller,https://m.media-amazon.com/images/I/81Wf24gZ8QL._AC_SY679_.jpg
+28,The Babadook (2014),Drama|Horror|Thriller,https://m.media-amazon.com/images/I/81UH3hTN7TL._AC_SY679_.jpg
+29,Sinister (2012),Horror|Thriller,https://m.media-amazon.com/images/I/81D86McpCOL._AC_SY679_.jpg
+30,Insidious (2010),Horror|Thriller,https://m.media-amazon.com/images/I/81FFHB894HL._AC_SY679_.jpg
+31,Shutter Island (2010),Mystery|Thriller,https://m.media-amazon.com/images/I/81oaD5APlXL._AC_SY679_.jpg
+32,Gone Girl (2014),Drama|Mystery|Thriller,https://m.media-amazon.com/images/I/81RPKpi0bnL._AC_SY679_.jpg
+33,The Girl with the Dragon Tattoo (2011),Crime|Drama|Mystery|Thriller,https://m.media-amazon.com/images/I/813uBNVyBkL._AC_SY679_.jpg
+34,Prisoners (2013),Crime|Drama|Mystery|Thriller,https://m.media-amazon.com/images/I/81D7DHPGy1L._AC_SY679_.jpg
+35,Zodiac (2007),Crime|Drama|Mystery|Thriller,https://m.media-amazon.com/images/I/81A8hwCUv-L._AC_SY679_.jpg
+36,KGF Chapter 1 (2018),Action|Drama|Thriller,https://m.media-amazon.com/images/I/81RmK8JVzRL._AC_SY679_.jpg
+37,KGF Chapter 2 (2022),Action|Drama|Thriller,https://m.media-amazon.com/images/I/716bo-axKSL._AC_SY679_.jpg
+38,3 Idiots (2009),Comedy|Drama,https://m.media-amazon.com/images/I/81niqzM96nL._AC_SY679_.jpg
+39,Dangal (2016),Action|Biography|Drama|Sport,https://m.media-amazon.com/images/I/81pBRoSZBdL._AC_SY679_.jpg
+40,Shershaah (2021),Action|Biography|Drama|War,https://m.media-amazon.com/images/I/81rpPBAC7NL._AC_SY679_.jpg
+41,Raatchasi (2019),Drama,https://m.media-amazon.com/images/I/81r4rDZAV7L._AC_SY679_.jpg
+42,Super Deluxe (2019),Action|Crime|Drama|Thriller,https://m.media-amazon.com/images/I/81Y84x6-HWL._AC_SY679_.jpg
+43,Haider (2014),Action|Crime|Drama|Thriller,https://m.media-amazon.com/images/I/81nJ3oaaEML._AC_SY679_.jpg
+44,Baahubali: The Beginning (2015),Action|Adventure|Drama|Fantasy|War,https://m.media-amazon.com/images/I/81MIi39xnsL._AC_SY679_.jpg
+45,Baahubali 2: The Conclusion (2017),Action|Adventure|Drama|Fantasy|War,https://m.media-amazon.com/images/I/811v04MsC7L._AC_SY679_.jpg
+46,Chennai Express (2013),Action|Comedy|Romance,https://m.media-amazon.com/images/I/81KpN3nj2wL._AC_SY679_.jpg
+47,Sultan (2016),Action|Drama|Sport,https://m.media-amazon.com/images/I/81wAjCqcWoL._AC_SY679_.jpg
+48,PK (2014),Comedy|Drama|Fantasy,https://m.media-amazon.com/images/I/81T3FR2Se9L._AC_SY679_.jpg
+49,Padmaavat (2018),Drama|History|Romance|War,https://m.media-amazon.com/images/I/81AheefXzBL._AC_SY679_.jpg
+50,Tumakuru Taan (2020),Drama,https://m.media-amazon.com/images/I/81J5y5Z8YqL._AC_SY679_.jpg

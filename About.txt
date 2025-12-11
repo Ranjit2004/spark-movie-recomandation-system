@@ -1,0 +1,63 @@
+MOVIE RECOMMENDATION SYSTEM PROJECT REPORT
+=========================================
+
+PROJECT OVERVIEW:
+-----------------
+This is a comprehensive Movie Recommendation System built using Apache Spark with machine learning capabilities. The system provides personalized movie recommendations based on user preferences and ratings.
+
+TECHNOLOGY STACK:
+-----------------
+- Backend: Apache Spark 3.3.0 with MLlib for collaborative filtering
+- Programming Languages: Scala 2.12.15, Python
+- Database: MongoDB for data persistence
+- Frontend: HTML5, CSS3, JavaScript with responsive design
+- Build Tool: SBT (Scala Build Tool)
+
+KEY FEATURES:
+-------------
+1. Advanced Recommendation Engine:
+   - Uses Alternating Least Squares (ALS) algorithm for collaborative filtering
+   - Provides personalized movie recommendations based on user ratings
+   - Supports large-scale distributed processing
+
+2. Data Management:
+   - MongoDB integration for persistent data storage
+   - CSV fallback mechanism for offline operation
+   - Automatic data generation for demonstration purposes
+
+3. User Interface:
+   - Beautiful, responsive web interface
+   - Movie rating system with interactive star controls
+   - Genre-based movie browsing (Horror, Thriller, Action, Comedy, Drama)
+   - Regional movie support (Kannada, Hindi, Telugu, Tamil)
+   - Offline functionality with locally stored posters
+
+4. Offline Capabilities:
+   - All movie posters downloaded and stored locally
+   - Service worker implementation for offline browsing
+   - No internet connection required for basic functionality
+
+IMPLEMENTATION DETAILS:
+-----------------------
+- Movie data stored in data/movies.csv and data/ratings.csv
+- Posters downloaded and stored in posters/ directory
+- Web server implemented with Node.js
+- Cross-platform execution scripts (run.sh, run.bat)
+- Responsive design that works on desktop and mobile devices
+
+HOW TO RUN:
+-----------
+1. Execute run.bat (Windows) or run.sh (Unix/Linux/macOS)
+2. Access the web interface at http://localhost:3000
+3. Rate movies to receive personalized recommendations
+
+PROJECT STRUCTURE:
+------------------
+- src/main/scala/: Scala source code for recommendation engine
+- data/: Movie data in CSV format
+- posters/: Locally stored movie posters
+- index.html, script.js, styles.css: Web frontend
+- server.js: Node.js web server
+- build.sbt: SBT build configuration
+
+This project demonstrates a complete end-to-end recommendation system with both backend processing capabilities and a user-friendly frontend interface, designed to work completely offline after initial setup.
